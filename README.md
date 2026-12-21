@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./wolia-banner.png" width="100%" alt="窝俩 Wolia">
+</p>
+
 <div align="center">
 
 # 🐱 窝俩 · Wolia 🐶
