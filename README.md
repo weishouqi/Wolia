@@ -6,11 +6,11 @@
 
 **两个人，四季，三餐，一辈子。**
 
-[![下载 Android 版](https://img.shields.io/badge/下载_APK-v1.0.0-C66139?style=for-the-badge)](https://github.com/weishouqi/Wolia/releases/download/v1.0.0/Wolia-release.apk)
+[![下载 Android 版](https://img.shields.io/badge/下载_APK-v1.0.1-C66139?style=for-the-badge)](https://github.com/weishouqi/Wolia/releases/download/v1.0.1/Wolia-release.apk)
 ![系统要求](https://img.shields.io/badge/Android-8.0%2B-647C55?style=for-the-badge)
 ![累计下载](https://img.shields.io/github/downloads/weishouqi/Wolia/total?style=for-the-badge&label=累计下载&color=946045)
 
-[直接下载 Android 安装包](https://github.com/weishouqi/Wolia/releases/download/v1.0.0/Wolia-release.apk) · [版本记录](https://github.com/weishouqi/Wolia/releases) · [隐私说明](./PRIVACY.md) · [反馈建议](https://github.com/weishouqi/Wolia/issues)
+[直接下载 Android 安装包](https://github.com/weishouqi/Wolia/releases/download/v1.0.1/Wolia-release.apk) · [版本记录](https://github.com/weishouqi/Wolia/releases) · [隐私说明](./PRIVACY.md) · [反馈建议](https://github.com/weishouqi/Wolia/issues)
 
 </div>
 
@@ -32,7 +32,7 @@
 
 ## 第一次使用
 
-1. 用 Android 8.0 或更高版本的手机下载 [Wolia-release.apk](https://github.com/weishouqi/Wolia/releases/download/v1.0.0/Wolia-release.apk)，按系统提示安装。
+1. 用 Android 8.0 或更高版本的手机下载 [Wolia-release.apk](https://github.com/weishouqi/Wolia/releases/download/v1.0.1/Wolia-release.apk)，按系统提示安装。
 2. 填写两个人的昵称。交换猫狗形象不会交换昵称。
 3. 选择恋爱起始日，当天算第 1 天。
 
@@ -42,6 +42,6 @@
 
 ## 源码与许可
 
-下载 [v1.0.0 源码包](./Wolia-Public-11-GitHub.zip)，解压后按包内的 BUILD.md 构建。v1.0.0 对应 Android 内部构建号 11。
+下载 [v1.0.1 源码包](./Wolia-Public-12-GitHub.zip)，解压后按包内的 BUILD.md 构建。v1.0.1 对应 Android 内部构建号 12。
 
 自有代码采用 [MIT 许可](./LICENSE)。插画、图标和横幅的使用范围见 [素材说明](./ASSETS.md)。第三方声明见 [SweetLove-LICENSE.txt](./SweetLove-LICENSE.txt)。
